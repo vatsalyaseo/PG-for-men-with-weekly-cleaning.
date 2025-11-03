@@ -1,0 +1,2 @@
+# PG-for-men-with-weekly-cleaning.
+Vathsalya Men’s PG Hostel is designed for those who want comfort, safety, and convenience in one place. Located in prime areas like Gachibowli, Madhapur, and Raidurg, our 10+ branches make commuting to IT parks, business hubs, and colleges easy.  Each room is fully furnished with comfortable beds, wardrobes, study tables, and attached bathrooms. 
